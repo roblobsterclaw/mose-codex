@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T06:45:42.833421+00:00",
+  "generated_at": "2026-12-06T03:49:09.677452+00:00",
   "source": "Yahoo Finance public chart endpoint",
   "methodology": "One-year price return for currently reported top-10 13F securities; excludes dividends.",
-  "ticker_count": 434,
+  "ticker_count": 433,
   "requested_ticker_count": 449,
   "errors": [
     "ATUS: HTTP Error 404: Not Found",
@@ -17,6 +17,7 @@
     "MMC: HTTP Error 404: Not Found",
     "OMI: insufficient history",
     "RYI: insufficient history",
+    "SITM: insufficient history",
     "SQ: HTTP Error 404: Not Found",
     "TICAW: HTTP Error 404: Not Found",
     "TPX: HTTP Error 404: Not Found",
@@ -1856,8 +1857,8 @@
     "PSNL": {
       "one_year_price_return_pct": 0.0,
       "from": "2026-12-02",
-      "to": "2026-12-03",
-      "observations": 2
+      "to": "2026-12-04",
+      "observations": 3
     },
     "PTC": {
       "one_year_price_return_pct": 13.2434,
@@ -2035,12 +2036,6 @@
     },
     "SIFY": {
       "one_year_price_return_pct": 10.9723,
-      "from": "2025-12-05",
-      "to": "2026-12-04",
-      "observations": 251
-    },
-    "SITM": {
-      "one_year_price_return_pct": 20.5255,
       "from": "2025-12-05",
       "to": "2026-12-04",
       "observations": 251
@@ -2540,8 +2535,8 @@
     "WRDIF": {
       "one_year_price_return_pct": 0.0,
       "from": "2026-09-22",
-      "to": "2026-12-03",
-      "observations": 52
+      "to": "2026-12-04",
+      "observations": 53
     },
     "WRLD": {
       "one_year_price_return_pct": -10.8676,
