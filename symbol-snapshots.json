@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:37:19.522883+00:00",
+  "generated_at": "2026-12-09T04:25:31.654488+00:00",
   "source": "mose-live-quote-snapshot",
   "symbols": {
     "AAPL": {
@@ -885,11 +885,11 @@
         "time": "16:00:02",
         "volume": 4164461,
         "week52_high": 259.64,
-        "week52_low": 173.623
+        "week52_low": 173.62
       },
       "metrics": {
         "week52High": 259.64,
-        "week52Low": 173.623,
+        "week52Low": 173.62,
         "marketCap": 121378750464,
         "peRatio": 54.20615384615384
       },
@@ -2026,9 +2026,9 @@
         "ticker": "IFNNF",
         "symbol": "IFNNF",
         "price": 48.76,
-        "prev_close": 51.07,
-        "change_pct": -4.523203446250249,
-        "date": "2026-12-07",
+        "prev_close": 48.76,
+        "change_pct": 0.0,
+        "date": "2026-12-08",
         "time": "16:00:00",
         "volume": 100,
         "week52_high": 103.5,
@@ -4457,11 +4457,11 @@
         "time": "16:00:02",
         "volume": 20760600,
         "week52_high": 92.01,
-        "week52_low": 61.7
+        "week52_low": 61.69
       },
       "metrics": {
         "week52High": 92.01,
-        "week52Low": 61.7,
+        "week52Low": 61.69,
         "marketCap": 153617776640,
         "peRatio": 13.18816067653277
       },
@@ -4574,7 +4574,7 @@
         "prev_close": 667.91,
         "change_pct": 0.48060367414772,
         "date": "2026-12-08",
-        "time": "18:49:40",
+        "time": "20:04:42",
         "volume": null,
         "week52_high": 721.63,
         "week52_low": 585.37
@@ -4973,7 +4973,7 @@
       "quote": {
         "ticker": "^DJI",
         "price": 50738.8,
-        "change_pct": 0.6310713019933759,
+        "change_pct": 0.6310912603182119,
         "source": "yahoo"
       },
       "metrics": {},
@@ -5004,8 +5004,8 @@
       "type": "Index",
       "quote": {
         "ticker": "^RUT",
-        "price": 2716.4946,
-        "change_pct": -0.3214744334439664,
+        "price": 2716.495,
+        "change_pct": -0.32162068940212407,
         "source": "yahoo"
       },
       "metrics": {},
