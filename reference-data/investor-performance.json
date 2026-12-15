@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T09:57:15.726134+00:00",
+  "generated_at": "2026-12-15T10:47:09.250488+00:00",
   "source": "Yahoo Finance public chart endpoint",
   "methodology": "One-year price return for currently reported top-10 13F securities; excludes dividends.",
-  "ticker_count": 433,
+  "ticker_count": 434,
   "requested_ticker_count": 449,
   "errors": [
     "ATUS: HTTP Error 404: Not Found",
@@ -12,7 +12,6 @@
     "BYON: HTTP Error 404: Not Found",
     "CCCS: insufficient history",
     "CMPO: insufficient history",
-    "DGNX: insufficient history",
     "FI: insufficient history",
     "HLX: insufficient history",
     "MMC: HTTP Error 404: Not Found",
@@ -25,1083 +24,1089 @@
   ],
   "returns": {
     "AAPL": {
-      "one_year_price_return_pct": 21.694,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 21.3637,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AARD": {
-      "one_year_price_return_pct": -93.7006,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -93.877,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ABG": {
-      "one_year_price_return_pct": -13.5856,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -14.73,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ACEL": {
-      "one_year_price_return_pct": 20.0885,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 18.3837,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ACGL": {
-      "one_year_price_return_pct": 6.6546,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 4.8475,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ACHC": {
-      "one_year_price_return_pct": 132.9132,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 139.1702,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ACRS": {
-      "one_year_price_return_pct": 10.7692,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 23.0284,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ADI": {
-      "one_year_price_return_pct": 21.2265,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 16.5419,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ADP": {
-      "one_year_price_return_pct": 16.9861,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 16.3993,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ADPT": {
-      "one_year_price_return_pct": 95.272,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 90.6947,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ADSK": {
-      "one_year_price_return_pct": -22.9136,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -23.2748,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AER": {
-      "one_year_price_return_pct": 23.1475,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 20.4387,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AFRM": {
-      "one_year_price_return_pct": -1.606,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -1.6296,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AJG": {
-      "one_year_price_return_pct": 8.1682,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 6.5732,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AKTS": {
-      "one_year_price_return_pct": -30.3571,
+      "one_year_price_return_pct": -28.2143,
       "from": "2026-01-09",
-      "to": "2026-12-11",
-      "observations": 233
+      "to": "2026-12-14",
+      "observations": 234
     },
     "ALAB": {
-      "one_year_price_return_pct": 25.6769,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 28.3169,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ALEC": {
-      "one_year_price_return_pct": 115.4362,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 119.7183,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ALK": {
-      "one_year_price_return_pct": -23.9494,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -27.25,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ALKT": {
-      "one_year_price_return_pct": -48.8111,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -45.2479,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ALV": {
-      "one_year_price_return_pct": 1.039,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -2.3244,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AM": {
-      "one_year_price_return_pct": 11.6861,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 12.3889,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AMAT": {
-      "one_year_price_return_pct": 19.544,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 13.7789,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AMC": {
-      "one_year_price_return_pct": 73.5849,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 89.8477,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AMD": {
-      "one_year_price_return_pct": 99.3927,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 96.7916,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AMR": {
-      "one_year_price_return_pct": -29.4114,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -30.705,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AMZN": {
-      "one_year_price_return_pct": 11.5832,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 13.8132,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AN": {
-      "one_year_price_return_pct": -13.3479,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -13.3134,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AON": {
-      "one_year_price_return_pct": -9.0958,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -10.2175,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "APD": {
-      "one_year_price_return_pct": 21.1193,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 19.1666,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "APH": {
-      "one_year_price_return_pct": 15.3513,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 12.0092,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "APO": {
-      "one_year_price_return_pct": -25.1266,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -27.474,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "APP": {
-      "one_year_price_return_pct": -33.1221,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -36.026,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "APPF": {
-      "one_year_price_return_pct": -11.5629,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -9.3577,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ARM": {
-      "one_year_price_return_pct": 19.9098,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 22.1356,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ARMK": {
-      "one_year_price_return_pct": 56.7344,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 55.2366,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ASH": {
-      "one_year_price_return_pct": 21.2172,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 19.3715,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ASML": {
-      "one_year_price_return_pct": 21.4886,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 16.8916,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ASPN": {
-      "one_year_price_return_pct": 40.0621,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 37.299,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ATAT": {
-      "one_year_price_return_pct": -2.0814,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -3.4873,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AVGO": {
-      "one_year_price_return_pct": -2.5366,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 2.4455,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AVTR": {
-      "one_year_price_return_pct": 20.0537,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 16.2234,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AXON": {
-      "one_year_price_return_pct": -30.1623,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -28.9422,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AXP": {
-      "one_year_price_return_pct": -21.445,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -21.5542,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "AZO": {
-      "one_year_price_return_pct": -8.1295,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -10.2015,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BABA": {
-      "one_year_price_return_pct": -43.9748,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -43.1341,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BAC": {
-      "one_year_price_return_pct": -17.7911,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -20.0072,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BAM": {
-      "one_year_price_return_pct": -4.7964,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -6.9348,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BBUC": {
-      "one_year_price_return_pct": -21.8541,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -23.6318,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BCO": {
-      "one_year_price_return_pct": 3.9682,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 5.0986,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BE": {
-      "one_year_price_return_pct": 85.239,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 97.198,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BEKE": {
-      "one_year_price_return_pct": 10.8796,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 11.747,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BFAM": {
-      "one_year_price_return_pct": -54.0959,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -54.5088,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BHC": {
-      "one_year_price_return_pct": 23.8439,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 26.3386,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BKNG": {
-      "one_year_price_return_pct": -26.6878,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -30.6484,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BKR": {
-      "one_year_price_return_pct": -1.003,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -4.8411,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BL": {
-      "one_year_price_return_pct": -57.8916,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -56.7128,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BLDR": {
-      "one_year_price_return_pct": -50.1383,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -51.5861,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BLKB": {
-      "one_year_price_return_pct": -21.876,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -19.6469,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BMY": {
-      "one_year_price_return_pct": 14.2912,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 1.0683,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BN": {
-      "one_year_price_return_pct": -8.848,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -11.2558,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BRK-A": {
-      "one_year_price_return_pct": 12.3561,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 11.0022,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BRK-B": {
-      "one_year_price_return_pct": 12.2518,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 10.8614,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BRO": {
-      "one_year_price_return_pct": -10.4386,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -12.0126,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BROS": {
-      "one_year_price_return_pct": -44.6861,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -46.1462,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BSY": {
-      "one_year_price_return_pct": -0.9857,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -0.9938,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BTI": {
-      "one_year_price_return_pct": 0.8231,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 0.8486,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BX": {
-      "one_year_price_return_pct": -25.0893,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -26.3137,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "BYSI": {
-      "one_year_price_return_pct": -83.8863,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -73.4171,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CACC": {
-      "one_year_price_return_pct": -3.5662,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -2.7217,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CARS": {
-      "one_year_price_return_pct": 6.338,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 3.2258,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CAVA": {
-      "one_year_price_return_pct": 15.1834,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 12.057,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CB": {
-      "one_year_price_return_pct": 15.4829,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 13.5312,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CBIO": {
-      "one_year_price_return_pct": 60.1845,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 71.1582,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CBRE": {
-      "one_year_price_return_pct": -15.3904,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -17.0139,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CBRS": {
-      "one_year_price_return_pct": -66.1459,
+      "one_year_price_return_pct": -67.2003,
       "from": "2026-05-14",
-      "to": "2026-12-11",
-      "observations": 147
+      "to": "2026-12-14",
+      "observations": 148
     },
     "CCJ": {
-      "one_year_price_return_pct": -30.5607,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -29.1936,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CDLX": {
-      "one_year_price_return_pct": -91.6667,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -91.7308,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CGON": {
-      "one_year_price_return_pct": 92.9898,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 94.7925,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CHD": {
-      "one_year_price_return_pct": 31.8875,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 29.4789,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CIEN": {
-      "one_year_price_return_pct": 11.2479,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 15.6259,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CIGI": {
-      "one_year_price_return_pct": -37.8341,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -39.3547,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CLS": {
-      "one_year_price_return_pct": -33.9869,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -33.6029,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CMCSA": {
-      "one_year_price_return_pct": 3.3693,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -1.2429,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CME": {
-      "one_year_price_return_pct": 15.0174,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 15.7359,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CMPR": {
-      "one_year_price_return_pct": -32.3774,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -32.1058,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CNH": {
-      "one_year_price_return_pct": 18.0808,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 21.1076,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CNI": {
-      "one_year_price_return_pct": 24.5786,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 22.4606,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CNM": {
-      "one_year_price_return_pct": -30.8255,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -29.0096,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "COF": {
-      "one_year_price_return_pct": -28.6711,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -29.8862,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "COGT": {
-      "one_year_price_return_pct": -40.8692,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -35.7107,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "COIN": {
-      "one_year_price_return_pct": -63.5347,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -62.1875,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "COO": {
-      "one_year_price_return_pct": -25.999,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -26.6896,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "COST": {
-      "one_year_price_return_pct": 18.5885,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 20.4518,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "COUR": {
-      "one_year_price_return_pct": -54.3317,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -52.8662,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CP": {
-      "one_year_price_return_pct": 19.8883,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 20.0618,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CPAY": {
-      "one_year_price_return_pct": 37.9575,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 39.2811,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CPB": {
-      "one_year_price_return_pct": -24.1127,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -25.1857,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CPNG": {
-      "one_year_price_return_pct": -32.3449,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -28.1956,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CPRT": {
-      "one_year_price_return_pct": -17.1968,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -15.3866,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CRCL": {
-      "one_year_price_return_pct": -47.1906,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -42.5523,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CRH": {
-      "one_year_price_return_pct": -28.4573,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -30.6774,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CRM": {
-      "one_year_price_return_pct": -37.2497,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -35.3838,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CROX": {
-      "one_year_price_return_pct": 71.0154,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 60.953,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CRSP": {
-      "one_year_price_return_pct": -24.1708,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -29.9022,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CRWD": {
-      "one_year_price_return_pct": 83.367,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 86.5469,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CSCO": {
-      "one_year_price_return_pct": 51.1311,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 52.0895,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CSGP": {
-      "one_year_price_return_pct": -52.2497,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -51.1529,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CSIQ": {
-      "one_year_price_return_pct": -84.0177,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -82.2348,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CSQR": {
-      "one_year_price_return_pct": -26.7054,
+      "one_year_price_return_pct": -28.1567,
       "from": "2026-07-16",
-      "to": "2026-12-11",
-      "observations": 105
+      "to": "2026-12-14",
+      "observations": 106
     },
     "CTOS": {
-      "one_year_price_return_pct": 53.6705,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 47.0874,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CVNA": {
-      "one_year_price_return_pct": -14.4465,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -12.6965,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CVX": {
-      "one_year_price_return_pct": 32.3222,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 31.4286,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CWST": {
-      "one_year_price_return_pct": -2.1504,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -4.5188,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "CYD": {
-      "one_year_price_return_pct": -45.044,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -44.9657,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DASH": {
-      "one_year_price_return_pct": -24.2296,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -24.0462,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DDL": {
-      "one_year_price_return_pct": -15.1961,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -11.7073,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DDOG": {
-      "one_year_price_return_pct": 13.2534,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 23.9,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DE": {
-      "one_year_price_return_pct": 29.7896,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 28.3006,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DECK": {
-      "one_year_price_return_pct": -25.2224,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -26.8584,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DELL": {
-      "one_year_price_return_pct": 131.4202,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 128.8024,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DEO": {
-      "one_year_price_return_pct": 14.0644,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 14.3612,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DG": {
-      "one_year_price_return_pct": 3.791,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 4.6942,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
+      "observations": 251
+    },
+    "DGNX": {
+      "one_year_price_return_pct": -98.687,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DHC": {
-      "one_year_price_return_pct": 67.1642,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 62.3218,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DIS": {
-      "one_year_price_return_pct": 18.0108,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 19.6579,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DKNG": {
-      "one_year_price_return_pct": -53.4347,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -54.8469,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DLTR": {
-      "one_year_price_return_pct": 13.8677,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 11.2526,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DMRA": {
-      "one_year_price_return_pct": -18.625,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 1.2025,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DNTH": {
-      "one_year_price_return_pct": 139.0458,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 136.1641,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DOLE": {
-      "one_year_price_return_pct": -13.5275,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -11.2468,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "DY": {
-      "one_year_price_return_pct": -50.0463,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -50.7532,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ECHO": {
-      "one_year_price_return_pct": -12.3219,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -9.8335,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "EDU": {
-      "one_year_price_return_pct": -12.5974,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -15.2395,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "EFX": {
-      "one_year_price_return_pct": -20.3777,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -20.9888,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "EIKN": {
-      "one_year_price_return_pct": -67.1333,
+      "one_year_price_return_pct": -67.6,
       "from": "2026-02-05",
-      "to": "2026-12-11",
-      "observations": 215
+      "to": "2026-12-14",
+      "observations": 216
     },
     "ELF": {
-      "one_year_price_return_pct": 50.55,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 43.8422,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ELTX": {
-      "one_year_price_return_pct": -90.5315,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -91.0915,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ELV": {
-      "one_year_price_return_pct": 2.9549,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 1.1922,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ELVN": {
-      "one_year_price_return_pct": 191.3998,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 193.71,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "EPD": {
-      "one_year_price_return_pct": 12.1071,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 12.0396,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "EQ": {
-      "one_year_price_return_pct": -8.5938,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -6.5574,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "EQIX": {
-      "one_year_price_return_pct": 31.3853,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 28.5058,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "EVCM": {
-      "one_year_price_return_pct": -52.649,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -52.3952,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "EWBC": {
-      "one_year_price_return_pct": -2.1299,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -2.7812,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "EXP": {
-      "one_year_price_return_pct": -19.454,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -21.7134,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "EXPD": {
-      "one_year_price_return_pct": 32.5909,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 31.53,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "EXPE": {
-      "one_year_price_return_pct": -6.5789,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -15.0679,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FBTC": {
-      "one_year_price_return_pct": -48.6462,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -45.9459,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FER": {
-      "one_year_price_return_pct": -8.9588,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -9.0437,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FERG": {
-      "one_year_price_return_pct": 10.5359,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 7.0519,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FICO": {
-      "one_year_price_return_pct": -66.8511,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -65.5203,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FIG": {
-      "one_year_price_return_pct": -56.8062,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -57.1266,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FLEX": {
-      "one_year_price_return_pct": 3.0669,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 5.5007,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FLUT": {
-      "one_year_price_return_pct": -69.5122,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -69.4447,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FNF": {
-      "one_year_price_return_pct": -25.6429,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -25.9513,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FOUR": {
-      "one_year_price_return_pct": -41.5418,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -39.8972,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FOXF": {
-      "one_year_price_return_pct": -2.4061,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -6.5851,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FROG": {
-      "one_year_price_return_pct": 50.3044,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 57.6417,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FSK": {
-      "one_year_price_return_pct": -29.7403,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -27.5726,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FTNT": {
-      "one_year_price_return_pct": 110.5449,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 106.5383,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FTV": {
-      "one_year_price_return_pct": 16.3481,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 13.5321,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FUN": {
-      "one_year_price_return_pct": -31.3883,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -34.9488,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FUTU": {
-      "one_year_price_return_pct": -47.8682,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -45.4136,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FWONA": {
-      "one_year_price_return_pct": 27.1265,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 24.0817,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FWONK": {
-      "one_year_price_return_pct": 19.8784,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 16.9549,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "FWRD": {
-      "one_year_price_return_pct": -12.6423,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -17.5154,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GDS": {
-      "one_year_price_return_pct": -64.9752,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -64.8679,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GE": {
-      "one_year_price_return_pct": 15.4698,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 12.4327,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GEHC": {
-      "one_year_price_return_pct": -6.6103,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -9.3665,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GEV": {
-      "one_year_price_return_pct": 1.9681,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 3.2626,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GFF": {
-      "one_year_price_return_pct": 28.7253,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 25.2082,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GFL": {
-      "one_year_price_return_pct": -6.7981,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -8.3012,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GGAL": {
-      "one_year_price_return_pct": -41.9748,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -43.6334,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GLBE": {
-      "one_year_price_return_pct": -9.2404,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -6.2078,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GLD": {
-      "one_year_price_return_pct": -13.82,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -15.2703,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GNRC": {
-      "one_year_price_return_pct": 27.8756,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 28.8645,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GOOG": {
-      "one_year_price_return_pct": -14.7237,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -14.9619,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GOOGL": {
-      "one_year_price_return_pct": -13.0751,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -13.5066,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GPC": {
-      "one_year_price_return_pct": -7.328,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -10.4086,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GPOR": {
-      "one_year_price_return_pct": -30.1519,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -29.8841,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GRAB": {
-      "one_year_price_return_pct": -45.8252,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -44.2231,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GRABW": {
@@ -1111,741 +1116,741 @@
       "observations": 96
     },
     "GRFS": {
-      "one_year_price_return_pct": -28.0088,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -28.9037,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GS": {
-      "one_year_price_return_pct": -10.7471,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -12.508,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GTLB": {
-      "one_year_price_return_pct": 23.0263,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 22.8557,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GUTS": {
-      "one_year_price_return_pct": -97.3475,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -97.5149,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "GXO": {
-      "one_year_price_return_pct": 6.4735,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 5.8464,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "HAFN": {
-      "one_year_price_return_pct": 62.5,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 50.8021,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "HCA": {
-      "one_year_price_return_pct": -0.7158,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 0.5367,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "HCC": {
-      "one_year_price_return_pct": -4.4839,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -3.7121,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "HDB": {
-      "one_year_price_return_pct": -20.3399,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -20.5335,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "HEI-A": {
-      "one_year_price_return_pct": 9.3237,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 8.2082,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "HGV": {
-      "one_year_price_return_pct": -2.3869,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -3.8506,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "HLLY": {
-      "one_year_price_return_pct": -43.9716,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -42.2705,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "HLT": {
-      "one_year_price_return_pct": 30.3097,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 26.2165,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "HNGE": {
-      "one_year_price_return_pct": 131.509,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 142.3917,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "HOOD": {
-      "one_year_price_return_pct": -43.8243,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -41.9139,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "HRI": {
-      "one_year_price_return_pct": -5.9874,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -9.1283,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "HTHT": {
-      "one_year_price_return_pct": 12.2759,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 14.0883,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "HUBB": {
-      "one_year_price_return_pct": -4.1429,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -4.7388,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "HUM": {
-      "one_year_price_return_pct": 54.5055,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 48.8025,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "IAU": {
-      "one_year_price_return_pct": -13.7177,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -15.1825,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "IBIT": {
-      "one_year_price_return_pct": -48.6719,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -45.9515,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ICLR": {
-      "one_year_price_return_pct": 6.4155,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 7.9406,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "IMXI": {
-      "one_year_price_return_pct": -68.9119,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -68.3388,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "INGM": {
-      "one_year_price_return_pct": 8.9828,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 16.4586,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "INTC": {
-      "one_year_price_return_pct": 44.5385,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 38.2565,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "INTU": {
-      "one_year_price_return_pct": -58.641,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -57.8277,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "IOVA": {
-      "one_year_price_return_pct": 195.4545,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 191.6667,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "IVZ": {
-      "one_year_price_return_pct": 5.674,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 2.3425,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "IWM": {
-      "one_year_price_return_pct": 3.703,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 3.5685,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "JBHT": {
-      "one_year_price_return_pct": 11.6771,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 8.9271,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "JBIO": {
-      "one_year_price_return_pct": 16.8892,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 15.1475,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "JOBY": {
-      "one_year_price_return_pct": -75.2862,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -74.2777,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "JOE": {
-      "one_year_price_return_pct": 1.9898,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 0.3367,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "JPM": {
-      "one_year_price_return_pct": -4.9039,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -8.1026,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "KARO": {
-      "one_year_price_return_pct": 26.7025,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 28.5683,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "KDK": {
-      "one_year_price_return_pct": -85.0242,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -83.6364,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "KEYS": {
-      "one_year_price_return_pct": 41.679,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 46.2213,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "KGC": {
-      "one_year_price_return_pct": -31.4112,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -34.9432,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "KHC": {
-      "one_year_price_return_pct": 0.4908,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -0.4082,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "KKR": {
-      "one_year_price_return_pct": -34.041,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -35.3238,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "KLAC": {
-      "one_year_price_return_pct": 19.0197,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 10.4391,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "KLC": {
-      "one_year_price_return_pct": -76.5217,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -77.8252,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "KNSL": {
-      "one_year_price_return_pct": 0.5156,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 1.5529,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "KO": {
-      "one_year_price_return_pct": 33.5508,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 31.6472,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "KRSA": {
-      "one_year_price_return_pct": 299.1485,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 299.5536,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "KSPI": {
-      "one_year_price_return_pct": 11.543,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 11.1664,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "KYMR": {
-      "one_year_price_return_pct": 70.6624,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 78.6765,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "LAD": {
-      "one_year_price_return_pct": -14.7192,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -15.0802,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "LAMR": {
-      "one_year_price_return_pct": 19.8984,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 19.4628,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "LAW": {
-      "one_year_price_return_pct": -33.4487,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -30.3614,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "LEGN": {
-      "one_year_price_return_pct": -24.776,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -27.0786,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "LEN": {
-      "one_year_price_return_pct": -36.4078,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -39.1297,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "LIME": {
-      "one_year_price_return_pct": -38.4231,
+      "one_year_price_return_pct": -38.5385,
       "from": "2026-07-01",
-      "to": "2026-12-11",
-      "observations": 115
+      "to": "2026-12-14",
+      "observations": 116
     },
     "LION": {
-      "one_year_price_return_pct": 69.1087,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 62.9854,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "LLY": {
-      "one_year_price_return_pct": 33.805,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 28.3527,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "LOAR": {
-      "one_year_price_return_pct": 8.4608,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 10.9852,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "LPLA": {
-      "one_year_price_return_pct": -33.6649,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -34.2527,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "LRCX": {
-      "one_year_price_return_pct": 13.4749,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 6.2021,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "LRN": {
-      "one_year_price_return_pct": 24.7287,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 24.8631,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "LW": {
-      "one_year_price_return_pct": -15.052,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -15.0185,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "LYEL": {
-      "one_year_price_return_pct": -54.8462,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -59.5062,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "LYV": {
-      "one_year_price_return_pct": 36.88,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 36.6794,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MA": {
-      "one_year_price_return_pct": 15.6313,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 15.3779,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MARA": {
-      "one_year_price_return_pct": -59.7222,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -59.0654,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MBC": {
-      "one_year_price_return_pct": -49.7854,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -53.5467,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MBGL": {
-      "one_year_price_return_pct": 15.5714,
+      "one_year_price_return_pct": 13.0,
       "from": "2026-06-26",
-      "to": "2026-12-11",
-      "observations": 118
+      "to": "2026-12-14",
+      "observations": 119
     },
     "MCFT": {
-      "one_year_price_return_pct": 13.9535,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 6.9312,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MCO": {
-      "one_year_price_return_pct": -2.3859,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -3.9836,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MDGL": {
-      "one_year_price_return_pct": -17.4419,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -17.8468,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MDLN": {
-      "one_year_price_return_pct": -1.9512,
+      "one_year_price_return_pct": -0.9268,
       "from": "2025-12-17",
-      "to": "2026-12-11",
-      "observations": 248
+      "to": "2026-12-14",
+      "observations": 249
     },
     "MELI": {
-      "one_year_price_return_pct": -27.7604,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -27.5967,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "META": {
-      "one_year_price_return_pct": 6.6917,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 1.7961,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MH": {
-      "one_year_price_return_pct": -25.7143,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -26.3188,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MKL": {
-      "one_year_price_return_pct": -15.2754,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -15.2322,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MLM": {
-      "one_year_price_return_pct": -10.7043,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -11.6552,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MOD": {
-      "one_year_price_return_pct": 80.8693,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 77.7957,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MRCY": {
-      "one_year_price_return_pct": 22.2983,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 19.3986,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MRNA": {
-      "one_year_price_return_pct": 698.0652,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 659.2747,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MSC": {
-      "one_year_price_return_pct": -67.0554,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -69.7406,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MSCI": {
-      "one_year_price_return_pct": 16.217,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 14.2509,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MSFT": {
-      "one_year_price_return_pct": -8.0705,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -9.8206,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MTZ": {
-      "one_year_price_return_pct": -23.7003,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -23.8054,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "MU": {
-      "one_year_price_return_pct": 213.8218,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 211.4316,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "NAVN": {
-      "one_year_price_return_pct": 121.3746,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 112.5043,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "NBIS": {
-      "one_year_price_return_pct": -3.8773,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 4.0177,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "NEM": {
-      "one_year_price_return_pct": 10.2099,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 3.7717,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "NET": {
-      "one_year_price_return_pct": 52.8502,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 58.3833,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "NFLX": {
-      "one_year_price_return_pct": -34.9827,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -36.6428,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "NG": {
-      "one_year_price_return_pct": -48.9186,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -47.6626,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "NGG": {
-      "one_year_price_return_pct": 7.4069,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 5.2348,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "NOW": {
-      "one_year_price_return_pct": -56.3325,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -49.0395,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "NU": {
-      "one_year_price_return_pct": -25.3254,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -24.6847,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "NUVB": {
-      "one_year_price_return_pct": -35.8244,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -35.9577,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "NVAX": {
-      "one_year_price_return_pct": 13.3942,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 11.2462,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "NVDA": {
-      "one_year_price_return_pct": -27.134,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -29.8769,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "NVTS": {
-      "one_year_price_return_pct": -18.9756,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -16.3317,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "NWSA": {
-      "one_year_price_return_pct": -0.3814,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -0.3455,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "NYT": {
-      "one_year_price_return_pct": 8.6803,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 9.5513,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ODTX": {
-      "one_year_price_return_pct": 0.8526,
+      "one_year_price_return_pct": 2.0706,
       "from": "2026-05-08",
-      "to": "2026-12-11",
-      "observations": 151
+      "to": "2026-12-14",
+      "observations": 152
     },
     "OKTA": {
-      "one_year_price_return_pct": 116.7886,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 122.5964,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "OLMA": {
-      "one_year_price_return_pct": -75.5219,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -78.1468,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "OLN": {
-      "one_year_price_return_pct": -36.339,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -35.8271,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "OMF": {
-      "one_year_price_return_pct": -22.755,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -21.1905,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ORKA": {
-      "one_year_price_return_pct": 211.6965,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 263.3555,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "OTIS": {
-      "one_year_price_return_pct": -19.5031,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -21.1697,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "OXY": {
-      "one_year_price_return_pct": 22.0112,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 22.2443,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "OZK": {
-      "one_year_price_return_pct": -9.9384,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -10.2015,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PAX": {
-      "one_year_price_return_pct": -44.9938,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -44.3175,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PAYP": {
-      "one_year_price_return_pct": -26.9824,
+      "one_year_price_return_pct": -26.8172,
       "from": "2026-03-12",
-      "to": "2026-12-11",
-      "observations": 191
+      "to": "2026-12-14",
+      "observations": 192
     },
     "PDD": {
-      "one_year_price_return_pct": -18.2565,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -22.029,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PENN": {
-      "one_year_price_return_pct": 32.423,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 36.2056,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PFE": {
-      "one_year_price_return_pct": 7.6209,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 5.7889,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PFGC": {
-      "one_year_price_return_pct": 21.4922,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 19.0698,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PGR": {
-      "one_year_price_return_pct": -4.9478,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -6.8751,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PINS": {
-      "one_year_price_return_pct": -21.1235,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -23.913,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PL": {
-      "one_year_price_return_pct": -35.0329,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -34.7368,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PLAY": {
-      "one_year_price_return_pct": -72.5076,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -73.8863,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PM": {
-      "one_year_price_return_pct": 16.7979,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 14.8791,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PPTA": {
-      "one_year_price_return_pct": -41.5742,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -39.0089,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PRGS": {
-      "one_year_price_return_pct": -17.0536,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -15.726,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PRI": {
-      "one_year_price_return_pct": 1.639,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 1.4193,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PRKS": {
-      "one_year_price_return_pct": -0.9279,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 0.7395,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PRMB": {
-      "one_year_price_return_pct": 41.6058,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 33.9952,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PSNL": {
@@ -1855,771 +1860,771 @@
       "observations": 7
     },
     "PTC": {
-      "one_year_price_return_pct": 11.4773,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 12.2123,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PVH": {
-      "one_year_price_return_pct": 25.1893,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 26.4966,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PWR": {
-      "one_year_price_return_pct": 36.0549,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 35.1687,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "PYPL": {
-      "one_year_price_return_pct": -10.0065,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -10.4544,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "QFIN": {
-      "one_year_price_return_pct": -69.5103,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -66.5799,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "QS": {
-      "one_year_price_return_pct": -76.8644,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -75.1616,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "QSR": {
-      "one_year_price_return_pct": 12.6429,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 12.1144,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "QVCG": {
-      "one_year_price_return_pct": -61.1083,
+      "one_year_price_return_pct": -59.8256,
       "from": "2026-08-10",
-      "to": "2026-12-11",
-      "observations": 88
+      "to": "2026-12-14",
+      "observations": 89
     },
     "RBLX": {
-      "one_year_price_return_pct": -19.1278,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -18.9282,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "RCUS": {
-      "one_year_price_return_pct": -18.6252,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -22.5924,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "RDDT": {
-      "one_year_price_return_pct": -57.8343,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -56.9291,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "RIG": {
-      "one_year_price_return_pct": 8.2324,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 5.1471,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "RLX": {
-      "one_year_price_return_pct": -28.3898,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -29.1667,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ROP": {
-      "one_year_price_return_pct": 4.8468,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 2.9937,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "RPD": {
-      "one_year_price_return_pct": 5.1988,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 18.5987,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "RPRX": {
-      "one_year_price_return_pct": 80.2292,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 78.3026,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "RSP": {
-      "one_year_price_return_pct": 9.5652,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 8.5618,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "RTO": {
-      "one_year_price_return_pct": -14.6444,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -14.4847,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "RYAAY": {
-      "one_year_price_return_pct": -16.3881,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -18.4806,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SAM": {
-      "one_year_price_return_pct": 9.3829,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 10.5692,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SAP": {
-      "one_year_price_return_pct": -19.7688,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -19.8127,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SATS": {
-      "one_year_price_return_pct": -28.6333,
+      "one_year_price_return_pct": -30.1025,
       "from": "2026-10-20",
-      "to": "2026-12-11",
-      "observations": 38
+      "to": "2026-12-14",
+      "observations": 39
     },
     "SBAC": {
-      "one_year_price_return_pct": -5.9272,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -7.8911,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SCHW": {
-      "one_year_price_return_pct": -6.508,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -4.45,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SE": {
-      "one_year_price_return_pct": -41.3694,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -39.6677,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SGOV": {
-      "one_year_price_return_pct": 0.0199,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 0.0298,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SHEL": {
-      "one_year_price_return_pct": 27.9552,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 27.7585,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SHOP": {
-      "one_year_price_return_pct": -1.7723,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 2.7401,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SHW": {
-      "one_year_price_return_pct": 7.0796,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 4.5699,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SIFY": {
-      "one_year_price_return_pct": 8.5031,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 0.531,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SITM": {
-      "one_year_price_return_pct": 22.3947,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 16.5065,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SLM": {
-      "one_year_price_return_pct": -43.4362,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -44.2809,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SNDK": {
-      "one_year_price_return_pct": 232.0982,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 241.606,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SNOW": {
-      "one_year_price_return_pct": 21.5987,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 29.1806,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SNX": {
-      "one_year_price_return_pct": 40.9225,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 45.0709,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SOLV": {
-      "one_year_price_return_pct": 0.8074,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 4.1275,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SONO": {
-      "one_year_price_return_pct": -0.9229,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 0.2182,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SOXL": {
-      "one_year_price_return_pct": -19.1321,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -25.425,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SOXX": {
-      "one_year_price_return_pct": 33.9822,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 30.2238,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SPCX": {
-      "one_year_price_return_pct": -10.059,
+      "one_year_price_return_pct": -8.6984,
       "from": "2026-06-12",
-      "to": "2026-12-11",
-      "observations": 127
+      "to": "2026-12-14",
+      "observations": 128
     },
     "SPGI": {
-      "one_year_price_return_pct": -2.9791,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -5.5062,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SPIR": {
-      "one_year_price_return_pct": -28.8681,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -25.8811,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SPOT": {
-      "one_year_price_return_pct": 6.0472,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 7.3603,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SPY": {
-      "one_year_price_return_pct": 3.4514,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 2.4533,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SRAD": {
-      "one_year_price_return_pct": -43.3146,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -43.6595,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "STRO": {
-      "one_year_price_return_pct": -12.5127,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -10.0705,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "STRZ": {
-      "one_year_price_return_pct": 101.0726,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 108.8261,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "STT": {
-      "one_year_price_return_pct": 21.4459,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 19.1314,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "STUB": {
-      "one_year_price_return_pct": -63.6559,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -67.9232,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "STX": {
-      "one_year_price_return_pct": 77.145,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 84.085,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SUNB": {
-      "one_year_price_return_pct": 6.2475,
+      "one_year_price_return_pct": 3.5777,
       "from": "2026-03-02",
-      "to": "2026-12-11",
-      "observations": 199
+      "to": "2026-12-14",
+      "observations": 200
     },
     "SW": {
-      "one_year_price_return_pct": 6.2651,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 2.3708,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SWIM": {
-      "one_year_price_return_pct": 32.7195,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 37.8743,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "SYK": {
-      "one_year_price_return_pct": -15.1035,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -17.5537,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TCOM": {
-      "one_year_price_return_pct": -37.4859,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -39.1371,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TCRX": {
-      "one_year_price_return_pct": -88.3168,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -87.6428,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TDG": {
-      "one_year_price_return_pct": -0.6936,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -2.6933,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TEAM": {
-      "one_year_price_return_pct": -24.568,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -22.0205,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TEL": {
-      "one_year_price_return_pct": -10.4102,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -12.137,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TEM": {
-      "one_year_price_return_pct": -22.0365,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -20.1689,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TFX": {
-      "one_year_price_return_pct": 31.6047,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 30.3267,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "THM": {
-      "one_year_price_return_pct": -41.9048,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -36.9792,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "THRY": {
-      "one_year_price_return_pct": -90.7216,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -90.8202,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TKO": {
-      "one_year_price_return_pct": 2.9412,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 5.558,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TLT": {
-      "one_year_price_return_pct": -6.3659,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -5.7895,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TME": {
-      "one_year_price_return_pct": -41.8771,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -41.2752,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TMO": {
-      "one_year_price_return_pct": 17.3097,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 16.7526,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TMUS": {
-      "one_year_price_return_pct": -18.9024,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -19.6115,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TPG": {
-      "one_year_price_return_pct": -33.3782,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -35.3311,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TRDA": {
-      "one_year_price_return_pct": -57.491,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -53.6718,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TROX": {
-      "one_year_price_return_pct": -61.242,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -64.1084,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TRS": {
-      "one_year_price_return_pct": 10.9702,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 10.7091,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TRU": {
-      "one_year_price_return_pct": -12.6757,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -13.9065,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TSAT": {
-      "one_year_price_return_pct": 42.5631,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 69.6787,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TSLA": {
-      "one_year_price_return_pct": -23.9215,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -23.7193,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TSM": {
-      "one_year_price_return_pct": 13.3304,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 12.3236,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TTAN": {
-      "one_year_price_return_pct": -30.8927,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -29.7352,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TTMI": {
-      "one_year_price_return_pct": -16.5464,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -16.7939,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TWST": {
-      "one_year_price_return_pct": 218.2671,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 216.5111,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TXG": {
-      "one_year_price_return_pct": 287.8396,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 282.9315,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "TXN": {
-      "one_year_price_return_pct": 53.7454,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 47.1315,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "U": {
-      "one_year_price_return_pct": 14.1464,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 9.7966,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "UBER": {
-      "one_year_price_return_pct": -29.0683,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -26.4232,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "UHAL-B": {
-      "one_year_price_return_pct": -2.3655,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -0.7993,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "UNH": {
-      "one_year_price_return_pct": -0.0439,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -0.3753,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "UNM": {
-      "one_year_price_return_pct": -7.1058,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -7.405,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "UNP": {
-      "one_year_price_return_pct": 19.4416,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 18.1852,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "UPB": {
-      "one_year_price_return_pct": -93.9941,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -94.2279,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "URBN": {
-      "one_year_price_return_pct": -13.3553,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -13.555,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "USFD": {
-      "one_year_price_return_pct": 47.2715,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 47.7297,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "UTI": {
-      "one_year_price_return_pct": -11.6747,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -4.6048,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "V": {
-      "one_year_price_return_pct": 23.4511,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 23.581,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "VAC": {
-      "one_year_price_return_pct": 119.8895,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 117.3665,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "VEEV": {
-      "one_year_price_return_pct": 18.5255,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 20.4861,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "VEON": {
-      "one_year_price_return_pct": 48.1619,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 47.5927,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "VGSH": {
-      "one_year_price_return_pct": -1.8377,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -1.8027,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "VICI": {
-      "one_year_price_return_pct": -16.8179,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -15.7692,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "VLO": {
-      "one_year_price_return_pct": 97.5401,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 97.1948,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "VMC": {
-      "one_year_price_return_pct": -2.6458,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -4.7425,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "VNET": {
-      "one_year_price_return_pct": -77.7778,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -77.2166,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "VRDN": {
-      "one_year_price_return_pct": 17.4559,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 20.4057,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "VTOL": {
-      "one_year_price_return_pct": 9.0542,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -2.3664,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "W": {
-      "one_year_price_return_pct": -5.7548,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -8.3486,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "WAB": {
-      "one_year_price_return_pct": 33.3846,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 30.0538,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "WAT": {
-      "one_year_price_return_pct": 19.5806,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 19.3529,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "WCC": {
-      "one_year_price_return_pct": 14.2095,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 12.8419,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "WDAY": {
-      "one_year_price_return_pct": -26.95,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -24.0856,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "WEN": {
-      "one_year_price_return_pct": 11.3821,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 17.497,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "WEX": {
-      "one_year_price_return_pct": 9.1364,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 11.0427,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "WMG": {
-      "one_year_price_return_pct": 21.3026,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 19.5691,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "WMS": {
-      "one_year_price_return_pct": -20.5586,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -21.7016,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "WMT": {
-      "one_year_price_return_pct": 6.401,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 4.9747,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "WRB": {
-      "one_year_price_return_pct": 5.6974,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 5.3256,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "WRDIF": {
       "one_year_price_return_pct": 0.0,
       "from": "2026-09-22",
-      "to": "2026-12-11",
-      "observations": 58
+      "to": "2026-12-14",
+      "observations": 59
     },
     "WRLD": {
-      "one_year_price_return_pct": -16.5185,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -12.2606,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "WSC": {
-      "one_year_price_return_pct": -15.8333,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -15.6863,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "WTW": {
-      "one_year_price_return_pct": 7.133,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 2.6605,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "WULF": {
-      "one_year_price_return_pct": -35.5199,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -30.2642,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "XNDU": {
-      "one_year_price_return_pct": -69.4132,
+      "one_year_price_return_pct": -67.2909,
       "from": "2026-03-23",
-      "to": "2026-12-11",
-      "observations": 184
+      "to": "2026-12-14",
+      "observations": 185
     },
     "XOM": {
-      "one_year_price_return_pct": 28.3791,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 28.4222,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "YMM": {
-      "one_year_price_return_pct": -18.7075,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -16.7413,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "YUM": {
-      "one_year_price_return_pct": 11.9621,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 10.8438,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "YUMC": {
-      "one_year_price_return_pct": 7.6432,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": 9.3294,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "Z": {
-      "one_year_price_return_pct": -60.5541,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -58.1457,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ZBIO": {
-      "one_year_price_return_pct": -43.9517,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -26.2044,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ZG": {
-      "one_year_price_return_pct": -58.635,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -56.3672,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ZNTL": {
-      "one_year_price_return_pct": 2.1429,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -0.7143,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     },
     "ZTS": {
-      "one_year_price_return_pct": -31.4006,
-      "from": "2025-12-12",
-      "to": "2026-12-11",
+      "one_year_price_return_pct": -33.5758,
+      "from": "2025-12-15",
+      "to": "2026-12-14",
       "observations": 251
     }
   }
