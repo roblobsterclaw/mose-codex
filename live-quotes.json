@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-16T22:08:32.374305+00:00",
+  "generated_at": "2026-12-17T01:12:28.419991+00:00",
   "source": "yahoo",
   "market_status": "closed",
   "indices": [
     {
       "name": "S&P 500",
       "ticker": "^GSPC",
-      "price": 6974.08,
-      "change_pct": 1.1695142932576659,
-      "vs_exit": 5.7977214460170865,
+      "price": 6893.46,
+      "change_pct": -1.3045881069441525,
+      "vs_exit": 4.574705320165664,
       "source": "yahoo"
     },
     {
       "name": "Dow Jones",
       "ticker": "^DJI",
       "price": 47916.42,
-      "change_pct": 0.4252673928201807,
+      "change_pct": -1.2024429067456233,
       "vs_exit": 3.2025551002175563,
       "source": "yahoo"
     },
@@ -852,11 +852,11 @@
     {
       "ticker": "IFNNF",
       "symbol": "IFNNF",
-      "price": 49.16,
+      "price": 47.38,
       "prev_close": 48.24,
-      "change_pct": 1.9071310116086124,
-      "date": "2026-12-16",
-      "time": "15:52:08",
+      "change_pct": -1.782752902155886,
+      "date": "2026-12-15",
+      "time": "16:00:00",
       "volume": 350,
       "week52_high": 103.5,
       "week52_low": 40.65
@@ -1884,11 +1884,11 @@
     {
       "ticker": "VFIAX",
       "symbol": "VFIAX",
-      "price": 637.65,
-      "prev_close": 646.01,
-      "change_pct": -1.2940976145880116,
+      "price": 645.16,
+      "prev_close": 637.64996,
+      "change_pct": 1.177768442108897,
       "date": "2026-12-16",
-      "time": "08:08:03",
+      "time": "18:49:40",
       "volume": null,
       "week52_high": 721.63,
       "week52_low": 585.37
