@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:44:05.677733+00:00",
+  "generated_at": "2026-12-17T08:10:55.694071+00:00",
   "source": "yahoo",
   "market_status": "closed",
   "indices": [
@@ -39,7 +39,7 @@
       "name": "VIX",
       "ticker": "^VIX",
       "price": 23.77,
-      "change_pct": -3.413246647704185,
+      "change_pct": 0,
       "vs_exit": null,
       "source": "yahoo"
     }
@@ -852,10 +852,10 @@
     {
       "ticker": "IFNNF",
       "symbol": "IFNNF",
-      "price": 47.38,
+      "price": 49.16,
       "prev_close": 48.24,
-      "change_pct": -1.782752902155886,
-      "date": "2026-12-15",
+      "change_pct": 1.9071310116086124,
+      "date": "2026-12-16",
       "time": "16:00:00",
       "volume": 350,
       "week52_high": 103.5,
