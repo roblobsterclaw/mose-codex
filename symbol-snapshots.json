@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:17:09.387057+00:00",
+  "generated_at": "2026-12-18T06:20:51.150108+00:00",
   "source": "mose-live-quote-snapshot",
   "symbols": {
     "AAPL": {
@@ -2025,10 +2025,10 @@
       "quote": {
         "ticker": "IFNNF",
         "symbol": "IFNNF",
-        "price": 49.16,
-        "prev_close": 48.24,
-        "change_pct": 1.9071310116086124,
-        "date": "2026-12-16",
+        "price": 51.23,
+        "prev_close": 49.16,
+        "change_pct": 4.210740439381612,
+        "date": "2026-12-17",
         "time": "16:00:00",
         "volume": 350,
         "week52_high": 103.5,
@@ -4574,7 +4574,7 @@
         "prev_close": 645.16,
         "change_pct": 3.191456382912771,
         "date": "2026-12-17",
-        "time": "18:50:07",
+        "time": "20:05:09",
         "volume": null,
         "week52_high": 721.63,
         "week52_low": 585.37
@@ -4973,7 +4973,7 @@
       "quote": {
         "ticker": "^DJI",
         "price": 48973.79,
-        "change_pct": 2.2066965770815155,
+        "change_pct": 2.2067392375053205,
         "source": "yahoo"
       },
       "metrics": {},
@@ -5005,7 +5005,7 @@
       "quote": {
         "ticker": "^RUT",
         "price": 2667.863,
-        "change_pct": 2.343589060949337,
+        "change_pct": 2.3436283216394176,
         "source": "yahoo"
       },
       "metrics": {},
