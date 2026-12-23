@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:02:16.132187+00:00",
+  "generated_at": "2026-12-23T01:07:19.758225+00:00",
   "source": "yahoo",
   "market_status": "closed",
   "indices": [
@@ -7,16 +7,16 @@
       "name": "S&P 500",
       "ticker": "^GSPC",
       "price": 7318.07,
-      "change_pct": -0.4230415448840431,
+      "change_pct": 0.2292732967829119,
       "vs_exit": 11.016095511157635,
       "source": "yahoo"
     },
     {
       "name": "Dow Jones",
       "ticker": "^DJI",
-      "price": 49781.23,
-      "change_pct": -0.03734952508873734,
-      "vs_exit": 7.218989482761937,
+      "price": 49799.8,
+      "change_pct": 0.4542648856470943,
+      "vs_exit": 7.258985614530776,
       "source": "yahoo"
     },
     {
@@ -1888,7 +1888,7 @@
       "prev_close": 677.88,
       "change_pct": -0.4233787691036769,
       "date": "2026-12-22",
-      "time": "18:29:55",
+      "time": "18:49:54",
       "volume": null,
       "week52_high": 721.63,
       "week52_low": 585.37
