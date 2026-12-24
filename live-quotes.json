@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:14:18.727858+00:00",
+  "generated_at": "2026-12-24T08:26:18.737117+00:00",
   "source": "yahoo",
   "market_status": "closed",
   "indices": [
@@ -7,16 +7,16 @@
       "name": "S&P 500",
       "ticker": "^GSPC",
       "price": 7378.44,
-      "change_pct": 0.8249442817573471,
+      "change_pct": 0.39841287983932505,
       "vs_exit": 11.931916442907205,
       "source": "yahoo"
     },
     {
       "name": "Dow Jones",
       "ticker": "^DJI",
-      "price": 50106.46,
-      "change_pct": 0.6533185298956974,
-      "vs_exit": 7.91947100861974,
+      "price": 50106.5,
+      "change_pct": 0.6158659271723924,
+      "vs_exit": 7.919557160761409,
       "source": "yahoo"
     },
     {
@@ -30,8 +30,8 @@
     {
       "name": "Russell 2000",
       "ticker": "^RUT",
-      "price": 2688.7798,
-      "change_pct": 0.4450464750483339,
+      "price": 2688.78,
+      "change_pct": -0.2552250654756036,
       "vs_exit": null,
       "source": "yahoo"
     },
@@ -39,7 +39,7 @@
       "name": "VIX",
       "ticker": "^VIX",
       "price": 15.68,
-      "change_pct": -9.62536023054756,
+      "change_pct": 0,
       "vs_exit": null,
       "source": "yahoo"
     }
@@ -271,7 +271,7 @@
       "time": "16:00:00",
       "volume": 9780396,
       "week52_high": 91.71,
-      "week52_low": 91.28
+      "week52_low": 91.27
     },
     {
       "ticker": "BLK",
@@ -852,10 +852,10 @@
     {
       "ticker": "IFNNF",
       "symbol": "IFNNF",
-      "price": 52.91,
-      "prev_close": 53.7,
-      "change_pct": -1.471135940409695,
-      "date": "2026-12-21",
+      "price": 51.39,
+      "prev_close": 52.91,
+      "change_pct": -2.8728028728028656,
+      "date": "2026-12-23",
       "time": "16:00:00",
       "volume": 2100,
       "week52_high": 103.5,
@@ -1888,7 +1888,7 @@
       "prev_close": 675.00995,
       "change_pct": 0.8281433481091678,
       "date": "2026-12-23",
-      "time": "18:49:53",
+      "time": "20:04:52",
       "volume": null,
       "week52_high": 721.63,
       "week52_low": 585.37
