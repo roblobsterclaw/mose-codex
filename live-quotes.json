@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:08:05.490758+00:00",
+  "generated_at": "2026-12-25T08:42:31.602555+00:00",
   "source": "yahoo",
   "market_status": "closed",
   "indices": [
@@ -14,9 +14,9 @@
     {
       "name": "Dow Jones",
       "ticker": "^DJI",
-      "price": 50539.15,
-      "change_pct": 0.863541347762349,
-      "vs_exit": 8.851400263065573,
+      "price": 50539.1,
+      "change_pct": 0.8633610409827038,
+      "vs_exit": 8.851292572888482,
       "source": "yahoo"
     },
     {
@@ -30,8 +30,8 @@
     {
       "name": "Russell 2000",
       "ticker": "^RUT",
-      "price": 2701.3967,
-      "change_pct": 0.4692425910072661,
+      "price": 2701.397,
+      "change_pct": 0.4692462752623768,
       "vs_exit": null,
       "source": "yahoo"
     },
@@ -39,7 +39,7 @@
       "name": "VIX",
       "ticker": "^VIX",
       "price": 14.82,
-      "change_pct": -5.484693877551017,
+      "change_pct": 0,
       "vs_exit": null,
       "source": "yahoo"
     }
@@ -853,9 +853,9 @@
       "ticker": "IFNNF",
       "symbol": "IFNNF",
       "price": 51.39,
-      "prev_close": 52.91,
-      "change_pct": -2.8728028728028656,
-      "date": "2026-12-23",
+      "prev_close": 51.39,
+      "change_pct": 0.0,
+      "date": "2026-12-24",
       "time": "16:00:00",
       "volume": 2100,
       "week52_high": 103.5,
@@ -1888,7 +1888,7 @@
       "prev_close": 680.6,
       "change_pct": 0.7155451072583021,
       "date": "2026-12-24",
-      "time": "18:49:31",
+      "time": "20:04:32",
       "volume": null,
       "week52_high": 721.63,
       "week52_low": 585.37
