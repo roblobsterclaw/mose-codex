@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:42:31.602555+00:00",
+  "generated_at": "2026-12-25T16:20:33.910619+00:00",
   "source": "mose-live-quote-snapshot",
   "symbols": {
     "AAPL": {
@@ -4545,11 +4545,11 @@
         "date": "2026-12-24",
         "time": "13:00:02",
         "volume": 1999941,
-        "week52_high": 447.45,
+        "week52_high": 447.54,
         "week52_low": 293.89
       },
       "metrics": {
-        "week52High": 447.45,
+        "week52High": 447.54,
         "week52Low": 293.89,
         "marketCap": 596574011392,
         "peRatio": 42.04981203007519
@@ -4972,13 +4972,13 @@
       "type": "Index",
       "quote": {
         "ticker": "^DJI",
-        "price": 50539.1,
-        "change_pct": 0.8633610409827038,
+        "price": 50539.15,
+        "change_pct": 0.8634608284354355,
         "source": "yahoo"
       },
       "metrics": {},
       "profile": {
-        "vsExit": 8.851292572888482
+        "vsExit": 8.851400263065573
       },
       "source": "yahoo"
     },
@@ -5004,8 +5004,8 @@
       "type": "Index",
       "quote": {
         "ticker": "^RUT",
-        "price": 2701.397,
-        "change_pct": 0.4692462752623768,
+        "price": 2701.3967,
+        "change_pct": 0.4692425910072661,
         "source": "yahoo"
       },
       "metrics": {},
