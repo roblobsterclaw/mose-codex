@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T09:27:36.817442+00:00",
+  "generated_at": "2027-01-01T17:58:43.378738+00:00",
   "source": "yahoo",
-  "market_status": "closed",
+  "market_status": "open",
   "indices": [
     {
       "name": "S&P 500",
@@ -30,8 +30,8 @@
     {
       "name": "Russell 2000",
       "ticker": "^RUT",
-      "price": 2621.442,
-      "change_pct": -0.897405847617169,
+      "price": 2621.4421,
+      "change_pct": -0.8971997538461023,
       "vs_exit": null,
       "source": "yahoo"
     },
