@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T09:29:36.585105+00:00",
+  "generated_at": "2027-01-02T13:17:38.019742+00:00",
   "source": "Yahoo Finance public chart endpoint",
   "methodology": "One-year price return for currently reported top-10 13F securities; excludes dividends.",
-  "ticker_count": 434,
+  "ticker_count": 433,
   "requested_ticker_count": 449,
   "errors": [
     "ATUS: HTTP Error 404: Not Found",
@@ -13,6 +13,7 @@
     "CCCS: insufficient history",
     "CMPO: insufficient history",
     "FI: insufficient history",
+    "GRABW: insufficient history",
     "HLX: insufficient history",
     "MMC: HTTP Error 404: Not Found",
     "OMI: insufficient history",
@@ -1108,12 +1109,6 @@
       "from": "2026-01-02",
       "to": "2026-12-31",
       "observations": 251
-    },
-    "GRABW": {
-      "one_year_price_return_pct": -89.2857,
-      "from": "2026-07-17",
-      "to": "2026-12-01",
-      "observations": 96
     },
     "GRFS": {
       "one_year_price_return_pct": -23.4848,
@@ -2540,8 +2535,8 @@
     "WRDIF": {
       "one_year_price_return_pct": 0.0,
       "from": "2026-09-22",
-      "to": "2026-12-31",
-      "observations": 71
+      "to": "2027-01-01",
+      "observations": 72
     },
     "WRLD": {
       "one_year_price_return_pct": -19.0621,
